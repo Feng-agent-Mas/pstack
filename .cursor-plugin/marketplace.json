@@ -3147,6 +3147,11 @@
       "name": "employment-fyi",
       "source": "third_party/employment-fyi",
       "description": "Free US work rules for layoffs, visas, background checks, job ads and contracts, each with its official source and checked date, as information, not legal advice."
+    },
+    {
+      "name": "wikivectors",
+      "source": "third_party/wikivectors",
+      "description": "Search, cite, and fact-check against current English Wikipedia (updated within the hour) with exact revision permalinks, infobox facts, wikitables, and CC BY-SA 4.0 attribution."
     }
   ]
 }
