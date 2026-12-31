@@ -645,6 +645,25 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `testee-ai` | [testee.ai](third_party/testee-ai/) | Cursor | Productivity | testee.ai is an AI interviewer for hiring teams. Connect your workspace to draft interviews from a job description, invite candidates, follow up on open invitations and read interview results with scores, must-haves and suggested questions for the next round. Scores are for people to review. The hiring decision stays with your team. Needs a testee.ai account; the 14-day trial needs no card. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
+## Install from the agents marketplace
+
+Primary entry for agent-agnostic installs: [`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json). It lists the first-party skill plugins in this repo. Claude Code and Codex manifests are included for those agents.
+
+```sh
+# Agents marketplace (any client that reads .agents/plugins/marketplace.json):
+# add GamerDubz/plugins (or cursor/plugins), then install <plugin>@cursor-plugins
+
+# Codex
+codex plugin marketplace add GamerDubz/plugins
+codex plugin install advisor@cursor-plugins
+
+# Claude Code
+claude plugin marketplace add GamerDubz/plugins
+claude plugin install advisor@cursor-plugins
+```
+
+Replace `advisor` with any plugin name from the table above that ships skills.
+
 ## Repository structure
 
 This is a multi-plugin marketplace repository. The root `.cursor-plugin/marketplace.json` lists all plugins, and each plugin has its own manifest:
